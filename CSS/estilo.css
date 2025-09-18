@@ -98,7 +98,7 @@ color: #444;
 
 .main-image{
 height: 400px;
-background-image: url('/img/g_1.jpg');
+background-image: url('../img/g_1.jpg');
 margin-bottom: 30px;
 position: relative;
 }
@@ -116,23 +116,23 @@ bottom: 25px;
 /* Gallery */
 
 #img2{
-    background-image: url('/img/g_2.jpg');
+    background-image: url('../img/g_2.jpg');
 }
 
 #img3{
-    background-image: url('/img/g_3.jpg');
+    background-image: url('../img/g_3.jpg');
 }
 
 #img4{
-    background-image: url('/img/g_4.jpg');
+    background-image: url('../img/g_4.jpg');
 }
 
 #img5{
-    background-image: url('/img/g_5.jpg');
+    background-image: url('../img/g_5.jpg');
 }
 
 #img6{
-    background-image: url('/img/g_6.jpg');
+    background-image: url('../img/g_6.jpg');
 }
 
 #gallery-container h1{
@@ -233,6 +233,12 @@ flex-direction: row;
 
 }
 
+.card p{
+    text-align: justify;
+}
+
+/* para mudar as imagens de fundo */
+
 body.detalhes #main-image-container .main-image {
     background-image: url("../img/g_2.jpg") !important; 
     background-size: cover;
@@ -263,6 +269,20 @@ body.detalhes3 #main-image-container .main-image {
     background-position: center;
     height: 400px;
     border-radius: 12px;
+    
+}
+
+body.detalhes4 #main-image-container .main-image {
+    background-image: url("../img/g_6.jpg") !important; 
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    border-radius: 12px;
+
+}
+
+.col-md-4{
+    margin-bottom: 30px;
     
 }
 
